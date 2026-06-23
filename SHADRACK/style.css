@@ -1,0 +1,362 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    display:flex;
+    margin:0;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#0d2b66;
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+}
+
+.main{
+    flex:1;
+    padding:20px;
+    margin-left:260px;
+    min-height:100vh;
+    background:#eef1f5;
+}
+
+.logo{
+    height:90px;
+    display:flex;
+    align-items:center;
+    padding:20px;
+    gap:15px;
+    font-size:20px;
+    border-bottom:1px solid rgba(255,255,255,.2);
+}
+
+.logo i{
+    font-size:35px;
+}
+
+.profile{
+    margin:20px;
+    background:#f1c40f;
+    color:#0d2b66;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    font-weight:bold;
+}
+
+.profile i{
+    font-size:30px;
+}
+
+.menu{
+    list-style:none;
+    margin-top:20px;
+}
+
+.menu li{
+    padding:18px 25px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:18px;
+}
+
+.menu li:hover{
+    background:#163b86;
+}
+
+.menu li.active{
+    background:#f1c40f;
+    color:#0d2b66;
+    font-weight:bold;
+}
+/* Main Content */
+
+.main{
+    margin-left:260px;
+    min-height:100vh;
+    background:#eef1f5;
+}
+
+/* Top Bar */
+
+.topbar{
+    height:80px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.topbar h2{
+    color:#0d2b66;
+}
+
+.icons i{
+    font-size:22px;
+    margin-left:25px;
+    color:#0d2b66;
+    cursor:pointer;
+}
+
+.icons i:hover{
+    color:#f1c40f;
+}
+/* Dashboard Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:0.3s;
+    border-top:4px solid #0d2b66;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    font-size:32px;
+    color:#0d2b66;
+    margin-bottom:10px;
+}
+
+.card h3{
+    font-size:30px;
+    margin-bottom:10px;
+    color:#222;
+}
+
+.card p{
+    color:#777;
+    font-size:18px;
+}
+/* Dashboard Content */
+
+.dashboard-content{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+    padding:30px;
+}
+
+/* Attendance */
+
+.attendance{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    min-height: 400px;
+}
+#attendanceChart{
+    width:100%;
+    height:300px;
+    margin-top:20px;
+    height:300px;
+}
+
+/* Assignments */
+
+.assignments{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.assignment{
+    margin-top:20px;
+    padding:15px;
+    border-left:5px solid #0d2b66;
+    background:#f7f7f7;
+    border-radius:8px;
+}
+
+.assignment h4{
+    color:#0d2b66;
+    margin-bottom:5px;
+}
+
+.assignment p{
+    color:#666;
+    font-size:14px;
+}
+/* Recent Messages */
+
+.messages-section{
+    padding:0 30px 30px;
+}
+
+.messages-section h2{
+    margin-bottom:20px;
+    color:#0d2b66;
+}
+
+.message-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.message{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.message:last-child{
+    border-bottom:none;
+}
+
+.avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#0d2b66;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.text{
+    flex:1;
+    margin-left:20px;
+}
+
+.text h4{
+    color:#0d2b66;
+    margin-bottom:5px;
+}
+
+.text p{
+    color:#666;
+}
+
+.message span{
+    color:#999;
+    font-size:14px;
+}
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width: 1024px){
+
+    .cards{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .dashboard-content{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .sidebar{
+        width:80px;
+    }
+
+    .sidebar h2,
+    .sidebar h3,
+    .menu span{
+        display:none;
+    }
+
+    .logo{
+        justify-content:center;
+    }
+
+    .profile{
+        justify-content:center;
+    }
+
+    .menu li{
+        justify-content:center;
+    }
+
+    .main{
+        margin-left:80px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .topbar{
+        padding:20px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .topbar{
+        flex-direction:column;
+        gap:10px;
+        height:auto;
+        padding:15px;
+    }
+
+}
+.notification{
+    position:relative;
+    display:inline-block;
+}
+
+.notification span{
+    position:absolute;
+    top:-8px;
+    right:-8px;
+    background:red;
+    color:white;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:11px;
+}
+.welcome{
+    margin:30px;
+    background:linear-gradient(135deg,#0d2b66,#3056d3);
+    color:white;
+    padding:30px;
+    border-radius:15px;
+}
+
+.welcome h2{
+    margin-bottom:10px;
+}

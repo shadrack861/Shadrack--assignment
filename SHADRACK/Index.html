@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+ <body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-user-shield"></i>
+        <h2>SmartAdmin</h2>
+    </div>
+
+    <div class="profile">
+        <i class="fa-solid fa-circle-user"></i>
+        <h3>Staff</h3>
+    </div>
+
+    <ul class="menu">
+
+        <li class="active">
+            <i class="fa-solid fa-table-columns"></i>
+            <span>Overview</span>
+        </li>
+
+        <li>
+            <i class="fa-solid fa-calendar"></i>
+            <span>My Timetable</span>
+        </li>
+
+        <li>
+            <i class="fa-solid fa-user-check"></i>
+            <span>Attendance</span>
+        </li>
+
+        <li>
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Grades & Reports</span>
+        </li>
+
+        <li>
+            <i class="fa-solid fa-book"></i>
+            <span>Assignments</span>
+        </li>
+
+        <li>
+            <i class="fa-solid fa-file-signature"></i>
+            <span>Leave Requests</span>
+        </li>
+
+        <li>
+            <i class="fa-solid fa-folder"></i>
+            <span>Resources</span>
+        </li>
+
+    </ul>
+
+</div> <!--close sidebar here-->
+
+<!-- Main Content -->
+
+<div class="main">
+
+    <!-- Top Navbar -->
+     <div class="welcome">
+
+    <div>
+        <h2>Welcome Back, shadrack 👋</h2>
+        <p>Here's what's happening today.</p>
+    </div>
+     </div>
+
+    <div class="topbar">
+
+        <h2>Overview</h2>
+
+        <div class="icons">
+            <div class="notification">
+                <i class="fa-solid fa-bell"></i>
+                <span class="badge">3</span>
+            </div>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <i class="fa-solid fa-book-open"></i>
+        <h3>8</h3>
+        <p>My Classes</p>
+     </div>
+
+     <div class="card">
+        <i class="fa-solid fa-user-check"></i>
+        <h3>96%</h3>
+        <p>Attendance</p>
+     </div>
+
+     <div class="card">
+        <i class="fa-solid fa-users"></i>
+        <h3>240</h3>
+        <p>Students</p>
+     </div>
+
+     <div class="card">
+        <i class="fa-solid fa-file-pen"></i>
+        <h3>12</h3>
+        <p>Pending Grading</p>
+        </div>
+    
+     <div class="dashboard-content">
+
+      <!-- Attendance Overview -->
+     <div class="attendance">
+
+        <h2>Attendance Overview</h2>
+
+        <div class="chart">
+
+            <canvas id="attendanceChart"></canvas>
+        </div>
+     </div>
+
+    </div>
+    
+    <div class="messages-section">
+
+     <h2>Recent Messages</h2>
+
+     <div class="message-card">
+
+        <div class="message">
+            <div class="avatar">A</div>
+
+            <div class="text">
+                <h4>Admin Office</h4>
+                <p>Staff meeting tomorrow at 9:00 AM.</p>
+            </div>
+
+            <span>2 min ago</span>
+        </div>
+
+        <div class="message">
+            <div class="avatar">P</div>
+
+            <div class="text">
+                <h4>Principal</h4>
+                <p>Please submit your lesson plans.</p>
+            </div>
+
+            <span>30 min ago</span>
+        </div>
+
+        <div class="message">
+            <div class="avatar">S</div>
+
+            <div class="text">
+                <h4>Student Council</h4>
+                <p>Sports Day starts next Monday.</p>
+            </div>
+
+            <span>1 hour ago</span>
+        </div>
+
+
+    </div>
+
+    <!-- Upcoming Assignments -->
+
+    <div class="assignments">
+
+        <h2>Upcoming Assignments</h2>
+
+        <div class="assignment">
+            <h4>Mathematics Quiz</h4>
+            <p>Tomorrow • 10:00 AM</p>
+        </div>
+
+
+        <div class="assignment">
+            <h4>Physics Report</h4>
+            <p>Friday • 2:00 PM</p>
+        </div>
+
+        <div class="assignment">
+            <h4>Programming Project</h4>
+            <p>Next Week</p>
+        </div>
+
+    </div>
+
+</div>
+</div> <!-- Main Content -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
